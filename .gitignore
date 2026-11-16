@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+chroma_db/
+audit_log.jsonl
+*.log
+.pytest_cache/
+.DS_Store
+
