@@ -21,5 +21,9 @@ MIN_SCORE = float(os.getenv("MIN_RELEVANCE_SCORE", "0.25"))
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "800"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
 
+# API server port
+API_PORT = int(os.getenv("API_PORT", "8000"))
+ROOT_PATH = os.getenv("ROOT_PATH", "")
+
 # Email delivery — always mock for prototype
 MOCK_EMAIL = os.getenv("MOCK_EMAIL", "true").lower() == "true"

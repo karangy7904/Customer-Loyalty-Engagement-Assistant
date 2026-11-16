@@ -13,8 +13,9 @@ from pathlib import Path
 
 import gradio as gr
 import requests
+from app import config
 
-API_BASE = "http://127.0.0.1:8000"
+API_BASE = f"http://127.0.0.1:{config.API_PORT}"
 
 # ── Scenario definitions (FR-03, evaluation) ──────────────────────────────────
 SCENARIOS = {

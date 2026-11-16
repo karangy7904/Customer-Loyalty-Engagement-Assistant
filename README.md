@@ -1,13 +1,19 @@
 # Customer Loyalty & Engagement Assistant (CEA)
 
-[![HCLTech Hackathon](https://img.shields.io/badge/HCLTech-Future%20Ready%20AI%20Engineer-blue)](.)
-[![Use Case](https://img.shields.io/badge/Use%20Case-5%20Customer%20Engagement-orange)](.)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-AWS%20EC2-orange?style=flat&logo=amazon-aws)](http://32.236.81.253/cea)
+[![Evaluation Report](https://img.shields.io/badge/Evaluation%20Report-100%25%20Verified-brightgreen)](./EVALUATION_REPORT.md)
+[![API Docs](https://img.shields.io/badge/Swagger%20API-Docs-blue)](http://32.236.81.253/cea-api/docs)
 [![LLM](https://img.shields.io/badge/LLM-Amazon%20Nova%20Pro-yellow)](.)
 [![Embeddings](https://img.shields.io/badge/Embeddings-Titan%20Text%20V2%201024d-green)](.)
 [![VectorDB](https://img.shields.io/badge/VectorDB-ChromaDB%20Local-purple)](.)
 
-A production-ready GenAI prototype for the **HCLTech Future Ready AI Engineer Hackathon — Use Case 5**.  
-Classifies retail/telecom customers, selects a policy-approved communication strategy, generates grounded email drafts, enforces safety/compliance checks, and routes all messages through human review before (mock) delivery.
+An end-to-end, policy-governed Agentic AI prototype built for **Customer Loyalty and Engagement (Retail / Telecom Customer Engagement)**.
+Classifies customers using deterministic activity, loyalty, active-plan, and payment indicators, retrieves policy-approved communication strategies via metadata-filtered ChromaDB vector store, drafts grounded messages using Amazon Bedrock Nova Pro, enforces automated safety and compliance checks, and pauses for **Human-in-the-Loop (HITL)** approval before controlled mock delivery.
+
+- **Live EC2 Deployment:** [http://32.236.81.253/cea](http://32.236.81.253/cea)
+- **Interactive REST API Docs:** [http://32.236.81.253/cea-api/docs](http://32.236.81.253/cea-api/docs)
+- **Detailed Evaluation Report:** [EVALUATION_REPORT.md](./EVALUATION_REPORT.md) (100% classification accuracy, 100% policy compliance, 100% safety refusal across 20 benchmark scenarios)
+- **GitHub Repository:** [https://github.com/karangy7904/Customer-Loyalty-Engagement-Assistant](https://github.com/karangy7904/Customer-Loyalty-Engagement-Assistant)
 
 ---
 

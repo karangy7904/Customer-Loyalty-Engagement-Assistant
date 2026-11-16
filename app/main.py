@@ -9,7 +9,8 @@ from app.ui import demo
 
 
 def _run_api():
-    uvicorn.run(fastapi_app, host="0.0.0.0", port=8000, log_level="info")
+    from app import config
+    uvicorn.run(fastapi_app, host="0.0.0.0", port=config.API_PORT, log_level="info")
 
 
 def main():
@@ -23,7 +24,13 @@ def main():
     import time; time.sleep(1.5)   # wait for API to be ready
 
     # Launch Gradio (blocking)
-    demo.launch(server_name="0.0.0.0", server_port=7860, share=False)
+    from app import config
+    demo.launch(
+        server_name="0.0.0.0",
+        server_port=7860,
+        root_path=config.ROOT_PATH if config.ROOT_PATH else None,
+        share=False,
+    )
 
 
 def _seed_campaigns():
